@@ -1,6 +1,6 @@
 # Sundered Souls Patch Notes
 
-The patch notes site for Sundered Souls, hosted with GitHub Pages at https://sorvan.github.io.
+The patch notes site for Sundered Souls, hosted with GitHub Pages at https://patchnotes.playsunderedsouls.com.
 
 ## Adding a new patch
 
@@ -21,7 +21,7 @@ The patch notes site for Sundered Souls, hosted with GitHub Pages at https://sor
 3. Paste the notes below that block in Markdown. Google Docs can export Markdown with File > Download > Markdown (.md).
 4. Commit and push. GitHub rebuilds the site in a minute or two.
 
-The new patch gets its own page at `https://sorvan.github.io/patches/<file name>/`, and it shows up on the home page automatically.
+The new patch gets its own page at `https://patchnotes.playsunderedsouls.com/patches/<file name>/`, and it shows up on the home page automatically.
 
 ## Formatting tips
 
