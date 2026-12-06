@@ -1,0 +1,23 @@
+---
+layout: default
+---
+<section class="hero">
+  <div class="hero-text">
+    <h1>{{ site.title }}</h1>
+    <p>Patch notes and dev notes for every update, newest first.</p>
+  </div>
+</section>
+
+{% assign patches = site.patches | sort: 'date' | reverse %}
+<ul class="patch-list">
+{% for p in patches %}
+  <li>
+    <a class="card" href="{{ p.url | relative_url }}">
+      <span class="card-dates">{{ p.dates }}</span>
+      <span class="card-title">{{ p.title }}{% if p.subtitle %}: {{ p.subtitle }}{% endif %}</span>
+      {% if p.summary %}<span class="card-summary">{{ p.summary }}</span>{% endif %}
+      <span class="card-link">Read the notes &rarr;</span>
+    </a>
+  </li>
+{% endfor %}
+</ul>

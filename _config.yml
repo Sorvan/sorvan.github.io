@@ -1,0 +1,24 @@
+title: Sundered Souls
+description: Patch notes and dev notes for Sundered Souls, by Sorvan.
+url: "https://sorvan.github.io"
+baseurl: ""
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+
+collections:
+  patches:
+    output: true
+    permalink: /patches/:name/
+
+defaults:
+  - scope:
+      path: ""
+      type: patches
+    values:
+      layout: patch
+
+exclude:
+  - README.md

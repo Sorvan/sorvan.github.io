@@ -1,0 +1,70 @@
+/*
+VOICE: a dev's own chronicle, calm and readable, a little dark-fantasy
+IDEA: a lantern-lit codex page for a roguelite about split souls
+COLOUR and TYPE: night ink ground, pale soul teal, one ember accent; Cinzel titles, Inter text
+LAYOUT: one reading column, cards for the patch list, notes set like a long article
+*/
+:root{
+  color-scheme:dark;
+  --bg:#0d1017; --panel:#141925; --line:#252c3c;
+  --ink:#e7e4dd; --muted:#9aa1b2; --soul:#7fd3d6; --ember:#e08a4a;
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font:16.5px/1.65 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;
+  overflow-x:clip;
+  background-image:radial-gradient(1200px 500px at 50% -200px,#16303a 0%,transparent 70%);
+  background-repeat:no-repeat;
+}
+a{color:var(--soul)}
+h1,h2,.brand,.card-title{font-family:Cinzel,Georgia,serif;letter-spacing:.01em}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* header and footer */
+.site-header{
+  max-width:780px; margin:0 auto; padding:22px max(5vw,18px);
+  display:flex; align-items:center; justify-content:space-between; gap:12px;
+}
+.brand{display:flex; align-items:center; gap:10px; color:var(--ink); text-decoration:none; font-size:20px; font-weight:700}
+.tag{color:var(--muted); font-size:14px}
+.site-footer{max-width:780px; margin:48px auto 0; padding:28px max(5vw,18px) 40px; color:var(--muted); font-size:14px; border-top:1px solid var(--line)}
+main{max-width:780px; margin:0 auto; padding:0 max(5vw,18px)}
+
+/* home */
+.hero{padding:28px 0 36px}
+.hero h1{font-size:clamp(34px,6vw,52px); line-height:1.05; margin:0 0 10px; text-wrap:balance}
+.hero p{margin:0; color:var(--muted); font-size:17px}
+
+.patch-list{list-style:none; margin:0; padding:0; display:grid; gap:14px}
+.card{
+  display:grid; gap:6px; padding:20px 22px; border-radius:12px; text-decoration:none; color:var(--ink);
+  background:var(--panel); border:1px solid var(--line); transition:border-color .2s, transform .2s;
+}
+.card:hover,.card:focus-visible{border-color:var(--soul); transform:translateY(-2px); outline:none}
+.card-dates{color:var(--muted); font-size:14px}
+.card-title{font-size:clamp(20px,3vw,24px); line-height:1.2; font-weight:700}
+.card-summary{color:#c8c5bf}
+.card-link{color:var(--soul); font-weight:600; font-size:15px; margin-top:4px}
+
+/* patch page */
+.patch-head{padding:24px 0 8px; border-bottom:1px solid var(--line); margin-bottom:8px}
+.dates{color:var(--muted); margin:0 0 6px; font-size:15px}
+.patch-head h1{font-size:clamp(34px,6vw,50px); line-height:1.05; margin:0}
+.subtitle{font-family:Cinzel,Georgia,serif; color:var(--ember); font-size:clamp(19px,3vw,24px); margin:8px 0 14px}
+.patch-body h2{
+  font-size:clamp(22px,3.4vw,28px); line-height:1.2; color:var(--soul);
+  margin:44px 0 12px; padding-bottom:8px; border-bottom:1px solid var(--line); text-wrap:balance;
+}
+.patch-body p{margin:0 0 14px; max-width:68ch}
+.patch-body p > strong:only-child{display:block; color:var(--ember); font-size:15.5px; margin-top:22px}
+.patch-body ul{margin:0 0 16px; padding-left:22px}
+.patch-body li{margin:6px 0}
+.patch-body li::marker{color:var(--soul)}
+.patch-body ul ul{margin:4px 0 6px}
+.patch-body ul ul li{margin:2px 0}
+.patch-body ul ul li::marker{color:var(--muted)}
+.patch-body .sign{font-family:Cinzel,Georgia,serif; color:var(--soul); font-size:18px}
+.back{margin:40px 0 0}
+.back a{font-weight:600; text-decoration:none}
